@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">CartaPresentacion</string>
+    <string name="Nombre">José A. Posadas Gudiño</string>
+    <string name="Ocupacion">Estudiante</string>
+    <string name="numero">+52 55 3415 7316</string>
+    <string name="perfil">\@josePosadas.1503</string>
+    <string name="correo">j.posadas@cua.uam.mx</string>
+</resources>
